@@ -1,0 +1,15 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+
+# dotnet install directory
+.dotnet/
+
+# Visual Studio 2015 cache/options directory
+.vs/
+
+# Visual Studio Code cache/options directory
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
