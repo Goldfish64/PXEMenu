@@ -1,7 +1,7 @@
 ﻿//
 //  Program.cs
 //
-//  Copyright © 2025 John Davis. All rights reserved.
+//  Copyright © 2025-2027 John Davis. All rights reserved.
 //
 
 using System.Text.Json;
