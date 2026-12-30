@@ -4,7 +4,8 @@
 //  Copyright © 2025 John Davis. All rights reserved.
 //
 
-namespace PXEMenuBuilder.Models {
+namespace PXEMenuBuilder.Models;
+
   /// <summary>
   /// Represents a PXE bootable item.
   /// </summary>
@@ -24,4 +25,3 @@ namespace PXEMenuBuilder.Models {
     /// </summary>
     public string? TemplateParam { get; set; }
   }
-}

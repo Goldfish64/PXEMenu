@@ -8,7 +8,8 @@ using System.Text.Json;
 using System.Text.Json.Serialization;
 using PXEMenuBuilder.Models;
 
-namespace PXEMenuBuilder {
+namespace PXEMenuBuilder;
+
   [JsonSerializable(typeof(PxeConfig))]
   [JsonSerializable(typeof(bool))]
   [JsonSerializable(typeof(int))]
@@ -132,4 +133,3 @@ namespace PXEMenuBuilder {
       BuildPxeMenu(pxeConfig, PxePlatformKind.EFI64, @"pxemenu_efi64.cfg");
     }
   }
-}

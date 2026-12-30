@@ -6,7 +6,8 @@
 
 using System.Text.Json.Serialization;
 
-namespace PXEMenuBuilder.Models {
+namespace PXEMenuBuilder.Models;
+
   /// <summary>
   /// Specifies the platform the PXE item should appear on.
   /// </summary>
@@ -27,4 +28,3 @@ namespace PXEMenuBuilder.Models {
     /// </summary>
     EFI64
   }
-}

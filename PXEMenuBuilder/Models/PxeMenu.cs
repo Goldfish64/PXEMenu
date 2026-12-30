@@ -4,7 +4,8 @@
 //  Copyright © 2025 John Davis. All rights reserved.
 //
 
-namespace PXEMenuBuilder.Models {
+namespace PXEMenuBuilder.Models;
+
   /// <summary>
   /// Represents a PXE menu.
   /// </summary>
@@ -14,4 +15,3 @@ namespace PXEMenuBuilder.Models {
     /// </summary>
     public List<PxeItemBase> Items { get; set; } = [];
   }
-}

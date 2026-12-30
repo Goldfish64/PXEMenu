@@ -6,7 +6,8 @@
 
 using System.Text.Json.Serialization;
 
-namespace PXEMenuBuilder.Models {
+namespace PXEMenuBuilder.Models;
+
   /// <summary>
   /// Represents the base class for PXE items.
   /// </summary>
@@ -30,4 +31,3 @@ namespace PXEMenuBuilder.Models {
     /// </summary>
     public List<PxePlatformKind>? Platforms { get; set; }
   }
-}
