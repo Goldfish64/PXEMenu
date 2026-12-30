@@ -11,7 +11,7 @@ namespace PXEMenuBuilder.Models;
   /// <summary>
   /// Specifies the platform the PXE item should appear on.
   /// </summary>
-  [JsonConverter(typeof(JsonStringEnumConverter))]
+[JsonConverter(typeof(JsonStringEnumConverter<PxePlatformKind>))]
   public enum PxePlatformKind {
     /// <summary>
     /// Indicates the legacy BIOS platform (32-bit and 64-bit).
